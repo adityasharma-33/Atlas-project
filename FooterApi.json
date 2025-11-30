@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Delhi,Dwarka"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "8700032077"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "aditya.sharam324717@gmail.com"
+  }
+]
